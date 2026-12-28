@@ -18,9 +18,6 @@ export default function ServiceCatalog() {
         {services.map((service, i) => (
           <FadeInUp key={service.id} delay={i * 80}>
             <article id={service.id} className="h-full border border-outline-variant bg-surface p-md">
-              <span className="font-label-sm text-label-sm text-accent uppercase tracking-widest block mb-base">
-                {service.number}
-              </span>
               <h3 className="font-h2 text-[clamp(18px,2vw,24px)] leading-[130%] font-semibold uppercase mb-md">
                 {service.title}
               </h3>

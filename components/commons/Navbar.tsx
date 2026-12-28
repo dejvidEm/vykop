@@ -8,6 +8,7 @@ import { useActiveLink } from "@/hooks/useActiveLink"
 import { useScrolled } from "@/hooks/useScrolled"
 import { cn } from "@/lib/utils"
 import Logo from "@/components/atoms/Logo"
+import PhoneMark from "@/components/atoms/PhoneMark"
 
 function NavLink({ href, label }: { href: string; label: string }) {
   const active = useActiveLink(href)
@@ -53,7 +54,7 @@ export default function Navbar() {
             href={siteConfig.phoneHref}
             className="font-label-sm text-label-sm uppercase tracking-widest text-primary hover:text-accent transition-colors"
           >
-            {siteConfig.phone}
+            <PhoneMark iconClassName="w-[14px] h-[14px] text-primary" />
           </a>
           <Link
             href="/#objednavka"
@@ -90,7 +91,7 @@ export default function Navbar() {
             href={siteConfig.phoneHref}
             className="font-label-sm text-label-sm uppercase tracking-widest text-primary py-1"
           >
-            {siteConfig.phone}
+            <PhoneMark iconClassName="w-[14px] h-[14px] text-primary" />
           </a>
           <Link
             href="/#objednavka"

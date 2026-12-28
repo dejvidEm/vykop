@@ -3,7 +3,10 @@ import { Epilogue, Inter } from "next/font/google"
 import "./globals.css"
 import Navbar from "@/components/commons/Navbar"
 import Footer from "@/components/commons/Footer"
+import ServiceArea from "@/components/sections/ServiceArea"
 import { rootMetadata } from "@/lib/seo/metadata"
+import { businessSchema, websiteSchema } from "@/lib/seo/schema"
+import JsonLd from "@/components/seo/JsonLd"
 
 const epilogue = Epilogue({
   subsets: ["latin", "latin-ext"],
@@ -32,8 +35,10 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
         />
       </head>
       <body>
+        <JsonLd data={[businessSchema(), websiteSchema()]} />
         <Navbar />
         {children}
+        <ServiceArea />
         <Footer />
       </body>
     </html>

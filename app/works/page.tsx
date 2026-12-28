@@ -1,16 +1,25 @@
 import type { Metadata } from "next"
 import { generatePageMetadata } from "@/lib/seo/metadata"
+import { breadcrumbSchema } from "@/lib/seo/schema"
+import JsonLd from "@/components/seo/JsonLd"
 import PageHeader from "@/components/sections/PageHeader"
 import WorksGrid from "@/components/sections/WorksGrid"
 
 export const metadata: Metadata = generatePageMetadata(
-  "Realizácie",
-  "Výkop základov, úprava terénu, búracie práce, prípojky na kľúč a dovoz materiálov."
+  "Realizácie zemných a výkopových prác",
+  "Výkop základov, úprava terénu, búracie práce, prípojky na kľúč a dovoz materiálov.",
+  "/works"
 )
 
 export default function WorksPage() {
   return (
     <main className="mt-[64px]">
+      <JsonLd
+        data={breadcrumbSchema([
+          { name: "Domov", path: "/" },
+          { name: "Realizácie", path: "/works" },
+        ])}
+      />
       <PageHeader
         eyebrow="Čo vieme urobiť"
         title="Realizácie"

@@ -1,18 +1,28 @@
 import type { Metadata } from "next"
 import Link from "next/link"
 import { generatePageMetadata } from "@/lib/seo/metadata"
-import { philosophy, process } from "@/data/team"
+import { breadcrumbSchema } from "@/lib/seo/schema"
+import { philosophy, aboutProcess } from "@/data/team"
 import { siteConfig } from "@/data/site"
 import FadeInUp from "@/components/utils/FadeInUp"
+import PhoneMark from "@/components/atoms/PhoneMark"
+import JsonLd from "@/components/seo/JsonLd"
 
 export const metadata: Metadata = generatePageMetadata(
-  "O nás",
-  "Kopnem ti — výkopové a zemné práce. Silný základ pre váš projekt."
+  "O nás — zemné práce Trebišov",
+  "Kopnem ti — výkopové a zemné práce. Silný základ pre váš projekt.",
+  "/about"
 )
 
 export default function AboutPage() {
   return (
     <main className="mt-[64px]">
+      <JsonLd
+        data={breadcrumbSchema([
+          { name: "Domov", path: "/" },
+          { name: "O nás", path: "/about" },
+        ])}
+      />
       <section className="px-6 md:px-container-margin pt-lg pb-lg md:pt-xl md:pb-xl">
         <div className="max-w-4xl">
           <FadeInUp>
@@ -68,9 +78,9 @@ export default function AboutPage() {
               </p>
               <a
                 href={siteConfig.phoneHref}
-                className="font-h2 text-h2 text-primary hover:text-accent transition-colors"
+                className="font-h2 text-h2 text-primary hover:text-accent transition-colors inline-flex"
               >
-                {siteConfig.phone}
+                <PhoneMark />
               </a>
             </FadeInUp>
           </div>
@@ -93,9 +103,9 @@ export default function AboutPage() {
 
           <div>
             <div className="flex flex-col gap-md">
-              {process.map((step, i) => (
+              {aboutProcess.map((step, i) => (
                 <FadeInUp key={step.number} delay={i * 80}>
-                  <div className={`flex items-start gap-md ${i < process.length - 1 ? "border-b border-outline-variant pb-md" : ""}`}>
+                  <div className={`flex items-start gap-md ${i < aboutProcess.length - 1 ? "border-b border-outline-variant pb-md" : ""}`}>
                     <span className="font-h2 text-h2 text-accent opacity-80 flex-shrink-0 leading-none">
                       {step.number}
                     </span>

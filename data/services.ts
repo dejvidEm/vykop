@@ -23,7 +23,7 @@ export const services: Service[] = [
       "Výkop jám",
       "Čistenie pozemkov",
       "Odstránenie pňov",
-      "A podobne",
+      "A iné",
     ],
     image:
       "https://images.unsplash.com/photo-1652303518335-949c16edc6d9?auto=format&fit=crop&w=1600&q=80",
@@ -50,7 +50,7 @@ export const services: Service[] = [
     title: "Dovoz a odvoz sypkých materiálov",
     description:
       "Dovezieme kameň, štrk, hlinu a ďalšie sypké materiály. Zabezpečíme aj odvoz prebytočnej zeminy a stavebného odpadu.",
-    items: ["Kameň", "Štrk", "Hlina a podobne"],
+    items: ["Kameň", "Štrk", "Hlina a iné"],
     image:
       "https://images.unsplash.com/photo-1580901369227-308f6f40bdeb?auto=format&fit=crop&w=1200&q=80",
     imageAlt: "Sypký stavebný materiál pripravený na dovoz",

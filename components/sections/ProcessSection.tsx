@@ -28,7 +28,7 @@ export default function ProcessSection() {
               <FadeInUp key={step.title} delay={i * 100}>
                 <div className={i < process.length - 1 ? "border-b border-outline-variant pb-md" : ""}>
                   <h4 className="font-label-sm text-label-sm uppercase font-bold text-primary mb-xs">
-                    {step.number} / {step.title}
+                    {step.title}
                   </h4>
                   <p className="font-body-md text-body-md text-on-surface-variant">{step.description}</p>
                 </div>

@@ -1,6 +1,7 @@
 import Link from "next/link"
 import FadeInUp from "@/components/utils/FadeInUp"
 import { siteConfig } from "@/data/site"
+import PhoneMark from "@/components/atoms/PhoneMark"
 
 export default function CTABanner() {
   return (
@@ -13,7 +14,7 @@ export default function CTABanner() {
                 Máte pozemok a zadanie?
               </h2>
               <p className="font-body-lg text-body-lg text-on-primary-container max-w-lg mb-lg">
-                Zavolajte na {siteConfig.phone} alebo vyplňte objednávku. Ozveme sa a dohodneme
+                Zavolajte na <PhoneMark className="align-middle" /> alebo vyplňte objednávku. Ozveme sa a dohodneme
                 obhliadku aj termín.
               </p>
               <div className="flex flex-col sm:flex-row gap-sm">
@@ -25,9 +26,9 @@ export default function CTABanner() {
                 </Link>
                 <a
                   href={siteConfig.phoneHref}
-                  className="inline-block border border-surface text-surface px-md py-sm font-label-sm text-label-sm uppercase tracking-widest hover:bg-surface hover:text-primary transition-all duration-300 text-center"
+                  className="inline-flex items-center justify-center border border-surface text-surface px-md py-sm font-label-sm text-label-sm uppercase tracking-widest hover:bg-surface hover:text-primary transition-all duration-300 text-center"
                 >
-                  {siteConfig.phone}
+                  <PhoneMark />
                 </a>
               </div>
             </div>

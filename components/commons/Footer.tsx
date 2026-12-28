@@ -2,6 +2,8 @@ import Link from "next/link"
 import { siteConfig } from "@/data/site"
 import { formatYear } from "@/lib/utils"
 import Logo from "@/components/atoms/Logo"
+import PhoneMark from "@/components/atoms/PhoneMark"
+import { serviceAreaPages } from "@/data/areas"
 
 export default function Footer() {
   const year = formatYear()
@@ -20,11 +22,11 @@ export default function Footer() {
             href={siteConfig.phoneHref}
             className="font-h2 text-h2 text-accent hover:text-surface transition-colors"
           >
-            {siteConfig.phone}
+            <PhoneMark />
           </a>
         </div>
 
-        <div className="grid grid-cols-2 gap-lg md:gap-xl">
+        <div className="grid grid-cols-2 md:grid-cols-3 gap-lg md:gap-xl">
           <div className="flex flex-col gap-base">
             <p className="font-label-sm text-label-sm uppercase tracking-widest text-surface mb-base">
               Navigácia
@@ -77,6 +79,21 @@ export default function Footer() {
             >
               Kontakt
             </Link>
+          </div>
+
+          <div className="flex flex-col gap-base col-span-2 md:col-span-1">
+            <p className="font-label-sm text-label-sm uppercase tracking-widest text-surface mb-base">
+              Kde pôsobíme
+            </p>
+            {serviceAreaPages.map((area) => (
+              <Link
+                key={area.slug}
+                href={`/posobime/${area.slug}`}
+                className="font-label-sm text-label-sm uppercase tracking-widest text-surface-variant hover:text-accent transition-colors opacity-80 hover:opacity-100"
+              >
+                {area.label}
+              </Link>
+            ))}
           </div>
         </div>
       </div>

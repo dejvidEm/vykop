@@ -19,10 +19,7 @@ export default function HomeServices() {
               href={service.href}
               className="group grid grid-cols-1 md:grid-cols-12 gap-sm md:gap-gutter border-t border-primary py-md"
             >
-              <span className="md:col-span-1 font-label-sm text-label-sm text-accent pt-1">
-                {service.number}
-              </span>
-              <h3 className="md:col-span-4 font-h2 text-[clamp(20px,2.4vw,32px)] leading-[130%] tracking-[-0.01em] font-semibold uppercase">
+              <h3 className="md:col-span-5 font-h2 text-[clamp(20px,2.4vw,32px)] leading-[130%] tracking-[-0.01em] font-semibold uppercase">
                 {service.title}
               </h3>
               <p className="md:col-span-6 font-body-md text-body-md text-on-surface-variant">

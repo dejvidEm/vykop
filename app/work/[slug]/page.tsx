@@ -3,6 +3,8 @@ import type { Metadata } from "next"
 import Link from "next/link"
 import { works, getWork } from "@/data/works"
 import { generatePageMetadata } from "@/lib/seo/metadata"
+import { breadcrumbSchema } from "@/lib/seo/schema"
+import JsonLd from "@/components/seo/JsonLd"
 import FadeInUp from "@/components/utils/FadeInUp"
 
 interface Props {
@@ -17,7 +19,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const { slug } = await params
   const work = getWork(slug)
   if (!work) return {}
-  return generatePageMetadata(work.title, work.description)
+  return generatePageMetadata(work.title, work.description, `/work/${work.slug}`)
 }
 
 export default async function WorkPage({ params }: Props) {
@@ -29,6 +31,13 @@ export default async function WorkPage({ params }: Props) {
 
   return (
     <main className="mt-[64px]">
+      <JsonLd
+        data={breadcrumbSchema([
+          { name: "Domov", path: "/" },
+          { name: "Realizácie", path: "/works" },
+          { name: work.title, path: `/work/${work.slug}` },
+        ])}
+      />
       <header className="pt-lg md:pt-xl pb-lg px-6 md:px-container-margin">
         <div className="mb-lg max-w-4xl">
           <FadeInUp>

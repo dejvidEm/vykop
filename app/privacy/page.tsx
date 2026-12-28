@@ -2,8 +2,13 @@ import type { Metadata } from "next"
 import { generatePageMetadata } from "@/lib/seo/metadata"
 import { privacySections } from "@/data/privacy"
 import FadeInUp from "@/components/utils/FadeInUp"
+import PhoneText from "@/components/atoms/PhoneText"
 
-export const metadata: Metadata = generatePageMetadata("Ochrana súkromia")
+export const metadata: Metadata = generatePageMetadata(
+  "Ochrana súkromia",
+  "Informácie o spracovaní osobných údajov na webe Kopnem ti.",
+  "/privacy"
+)
 
 export default function PrivacyPage() {
   return (
@@ -36,7 +41,7 @@ export default function PrivacyPage() {
               {section.title}
             </h2>
             <p className="font-body-lg text-body-lg text-on-surface-variant leading-relaxed">
-              {section.content}
+              <PhoneText text={section.content} />
             </p>
           </FadeInUp>
         ))}

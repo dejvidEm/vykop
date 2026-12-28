@@ -1,5 +1,6 @@
 import { InfoPage } from "@/data/info"
 import FadeInUp from "@/components/utils/FadeInUp"
+import PhoneText from "@/components/atoms/PhoneText"
 
 interface InfoContentProps {
   page: InfoPage
@@ -12,7 +13,7 @@ export default function InfoContent({ page }: InfoContentProps) {
         <FadeInUp key={i} delay={i * 60} className="mb-lg">
           <h2 className="font-h2 text-h2 text-primary mb-md">{section.heading}</h2>
           <p className="font-body-lg text-body-lg text-on-surface-variant leading-relaxed">
-            {section.body}
+            <PhoneText text={section.body} />
           </p>
         </FadeInUp>
       ))}

@@ -1,18 +1,30 @@
 import type { Metadata } from "next"
 import Link from "next/link"
 import { generatePageMetadata } from "@/lib/seo/metadata"
+import { breadcrumbSchema, servicesSchema } from "@/lib/seo/schema"
+import JsonLd from "@/components/seo/JsonLd"
 import PageHeader from "@/components/sections/PageHeader"
 import ServicesGrid from "@/components/sections/ServicesGrid"
 import FadeInUp from "@/components/utils/FadeInUp"
 
 export const metadata: Metadata = generatePageMetadata(
-  "Služby",
-  "Zemné a výkopové práce, búracie práce, dovoz sypkých materiálov a prípojky na kľúč."
+  "Výkopové a zemné práce — služby",
+  "Zemné a výkopové práce, búracie práce, dovoz sypkých materiálov a prípojky na kľúč.",
+  "/services"
 )
 
 export default function ServicesPage() {
   return (
     <main className="mt-[64px]">
+      <JsonLd
+        data={[
+          servicesSchema(),
+          breadcrumbSchema([
+            { name: "Domov", path: "/" },
+            { name: "Služby", path: "/services" },
+          ]),
+        ]}
+      />
       <PageHeader
         eyebrow="Ponuka služieb"
         title="Naše služby."

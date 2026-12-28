@@ -1,6 +1,7 @@
 import FadeInUp from "@/components/utils/FadeInUp"
 import ContactForm from "@/components/sections/ContactForm"
 import { siteConfig } from "@/data/site"
+import PhoneMark from "@/components/atoms/PhoneMark"
 
 export default function OrderSection() {
   return (
@@ -20,9 +21,9 @@ export default function OrderSection() {
             </p>
             <a
               href={siteConfig.phoneHref}
-              className="font-h2 text-h2 text-primary hover:text-accent transition-colors"
+              className="font-h2 text-h2 text-primary hover:text-accent transition-colors inline-flex"
             >
-              {siteConfig.phone}
+              <PhoneMark />
             </a>
           </FadeInUp>
         </div>

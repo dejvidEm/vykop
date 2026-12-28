@@ -18,9 +18,6 @@ export default function ServicesGrid() {
                   className="w-full h-full object-cover grayscale group-hover:grayscale-0 transition-all duration-500"
                 />
               </div>
-              <span className="font-label-sm text-label-sm text-accent uppercase tracking-widest mb-base block">
-                {service.number}
-              </span>
               <h2 className="font-h2 text-h2 mb-base">{service.title}</h2>
               <p className="font-body-md text-body-md text-on-surface-variant mb-md">
                 {service.description}

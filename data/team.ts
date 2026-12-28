@@ -2,7 +2,7 @@ export const philosophy = [
   {
     title: "Presnosť",
     description:
-      "Výkop, terén aj prípojky robíme podľa zadania. Každý centimeter rozhoduje o tom, ako pôjde ďalšia etapa stavby.",
+      "Výkop, terén aj prípojky robíme podľa zadania a v súlade s aktuálnymi technickými normami. Každý centimeter rozhoduje o tom, ako pôjde ďalšia etapa stavby.",
   },
   {
     title: "Spoľahlivosť",
@@ -12,7 +12,7 @@ export const philosophy = [
   {
     title: "Komplet",
     description:
-      "Zemné práce, búranie, materiál aj prípojky vieme riešiť spolu. Menej koordinácie pre vás, jeden kontakt na celý začiatok stavby.",
+      "Zemné práce, búranie, materiál aj prípojky vieme riešiť spolu. Menej koordinácie pre vás, jeden kontakt na celý priebeh stavby.",
   },
 ]
 
@@ -38,3 +38,13 @@ export const process = [
     description: "Pozemok necháme pripravený na ďalšiu etapu. Materiál odvezieme alebo uložíme podľa dohody.",
   },
 ]
+
+export const aboutProcess = process.map((step) =>
+  step.number === "04"
+    ? {
+        ...step,
+        description:
+          "Pozemok odovzdáme podľa zadania zákazníka. Materiál odvezieme alebo uložíme podľa dohody.",
+      }
+    : step
+)

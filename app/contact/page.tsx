@@ -4,15 +4,28 @@ import { siteConfig } from "@/data/site"
 import ContactForm from "@/components/sections/ContactForm"
 import FAQSection from "@/components/sections/FAQSection"
 import FadeInUp from "@/components/utils/FadeInUp"
+import PhoneMark from "@/components/atoms/PhoneMark"
+import JsonLd from "@/components/seo/JsonLd"
+import { breadcrumbSchema, faqSchema } from "@/lib/seo/schema"
 
 export const metadata: Metadata = generatePageMetadata(
-  "Kontakt",
-  "Objednajte si výkopové a zemné práce. Zavolajte na 0917 349 360 alebo vyplňte formulár."
+  "Kontakt — výkopové práce Trebišov a Košice",
+  "Objednajte si výkopové a zemné práce. Zavolajte na 0917 349 360 alebo vyplňte formulár.",
+  "/contact"
 )
 
 export default function ContactPage() {
   return (
     <main className="mt-[64px]">
+      <JsonLd
+        data={[
+          faqSchema(),
+          breadcrumbSchema([
+            { name: "Domov", path: "/" },
+            { name: "Kontakt", path: "/contact" },
+          ]),
+        ]}
+      />
       <section className="px-6 md:px-container-margin pt-lg pb-lg md:pt-xl">
         <div className="max-w-3xl">
           <FadeInUp>
@@ -47,9 +60,9 @@ export default function ContactPage() {
               </p>
               <a
                 href={siteConfig.phoneHref}
-                className="font-h2 text-[clamp(18px,2.5vw,32px)] leading-[130%] tracking-[-0.01em] font-semibold text-primary hover:text-accent block"
+                className="font-h2 text-[clamp(18px,2.5vw,32px)] leading-[130%] tracking-[-0.01em] font-semibold text-primary hover:text-accent inline-flex"
               >
-                {siteConfig.phone}
+                <PhoneMark />
               </a>
             </div>
           </FadeInUp>
@@ -90,13 +103,13 @@ export default function ContactPage() {
           </FadeInUp>
           <FadeInUp delay={100} className="w-full md:w-1/3 flex flex-col gap-sm items-start">
             <p className="font-body-lg text-body-lg opacity-80">
-              Zemné práce, búranie, materiál aj prípojky. Jeden kontakt na začiatok stavby.
+              Zemné práce, búranie, materiál aj prípojky. Jeden kontakt na celý priebeh stavby.
             </p>
             <a
               href={siteConfig.phoneHref}
               className="inline-flex items-center gap-xs font-label-sm text-label-sm uppercase tracking-widest border-b border-accent pb-1 group"
             >
-              Zavolať {siteConfig.phone}
+              Zavolať <PhoneMark />
               <span className="material-symbols-outlined text-[18px] group-hover:translate-x-1 transition-transform">
                 arrow_forward
               </span>
