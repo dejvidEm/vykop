@@ -24,9 +24,8 @@ export const works: Work[] = [
     year: "Na kľúč",
     description:
       "Presný výkop základov podľa projektu. Pripravíme jamu, vyrovnáme dno a zabezpečíme odvoz vyťaženej zeminy.",
-    image:
-      "https://images.unsplash.com/photo-1652303518335-949c16edc6d9?auto=format&fit=crop&w=1600&q=80",
-    imageAlt: "Výkop základov na stavenisku rodinného domu",
+    image: "/realizacie/vykop-01.jpg",
+    imageAlt: "Bager pri výkope základov na pozemku rodinného domu",
     featured: true,
     span: "large",
     challenge:
@@ -43,16 +42,16 @@ export const works: Work[] = [
     ],
     gallery: [
       {
-        src: "https://images.unsplash.com/photo-1652303518335-949c16edc6d9?auto=format&fit=crop&w=1400&q=80",
-        alt: "Stavenisko pripravené na zakladanie stavby",
+        src: "/realizacie/vykop-02.jpg",
+        alt: "Výkop ryhy pri rodinnom dome",
       },
       {
-        src: "https://images.unsplash.com/photo-1652303518335-949c16edc6d9?auto=format&fit=crop&w=1200&q=80",
-        alt: "Bager pri výkopových prácach",
+        src: "/realizacie/vykop-03.jpg",
+        alt: "Bager pri výkopových prácach na pozemku",
       },
       {
-        src: "https://images.unsplash.com/photo-1504307651254-35680f356dfd?auto=format&fit=crop&w=1200&q=80",
-        alt: "Priebeh stavebných prác na pozemku",
+        src: "/realizacie/vykop-04.jpg",
+        alt: "Výkop pri základoch a betónových tvárniciach",
       },
     ],
   },
@@ -63,9 +62,8 @@ export const works: Work[] = [
     year: "Pozemok",
     description:
       "Vyrovnáme terén, vyčistíme pozemok a pripravíme plochu na stavbu, záhradu alebo spevnené plochy.",
-    image:
-      "https://images.unsplash.com/photo-1614536932221-a5cfa068755d?auto=format&fit=crop&w=1400&q=80",
-    imageAlt: "Úprava terénu a príprava pozemku",
+    image: "/realizacie/teren-01.jpg",
+    imageAlt: "Upravený a vyrovnaný terén pri rodinnom dome",
     featured: true,
     span: "small",
     challenge:
@@ -82,16 +80,16 @@ export const works: Work[] = [
     ],
     gallery: [
       {
-        src: "https://images.unsplash.com/photo-1614536932221-a5cfa068755d?auto=format&fit=crop&w=1400&q=80",
-        alt: "Upravený terén pozemku",
+        src: "/realizacie/teren-02.jpg",
+        alt: "Bager pri úprave terénu na pozemku",
       },
       {
-        src: "https://images.unsplash.com/photo-1504307651254-35680f356dfd?auto=format&fit=crop&w=1200&q=80",
-        alt: "Príprava staveniska",
+        src: "/realizacie/podlozie-01.jpg",
+        alt: "Príprava plochy pred dokončením terénu",
       },
       {
-        src: "https://images.unsplash.com/photo-1541888946425-d81bb19240f5?auto=format&fit=crop&w=1200&q=80",
-        alt: "Zemné práce na pozemku",
+        src: "/realizacie/podlozie-02.jpg",
+        alt: "Upravovaná plocha so štrkovým podkladom",
       },
     ],
   },
@@ -102,9 +100,8 @@ export const works: Work[] = [
     year: "Objekty",
     description:
       "Odstránime rôzne typy objektov a uvoľníme miesto pre novú výstavbu. Súčasťou je aj naloženie a odvoz.",
-    image:
-      "https://images.unsplash.com/photo-1647163756796-b362425f19a3?auto=format&fit=crop&w=1400&q=80",
-    imageAlt: "Búracie práce a odstraňovanie objektov",
+    image: "/realizacie/teren-02.jpg",
+    imageAlt: "Bager pri práci na pozemku",
     featured: false,
     span: "medium",
     challenge:
@@ -121,16 +118,16 @@ export const works: Work[] = [
     ],
     gallery: [
       {
-        src: "https://images.unsplash.com/photo-1647163756796-b362425f19a3?auto=format&fit=crop&w=1400&q=80",
-        alt: "Odstraňovanie stavebného objektu",
+        src: "/realizacie/stroj-01.jpg",
+        alt: "Bager pripravený na presun na stavbu",
       },
       {
-        src: "https://images.unsplash.com/photo-1504307651254-35680f356dfd?auto=format&fit=crop&w=1200&q=80",
-        alt: "Stavenisko po búracích prácach",
+        src: "/realizacie/vykop-01.jpg",
+        alt: "Technika pri zemných prácach na pozemku",
       },
       {
-        src: "https://images.unsplash.com/photo-1541888946425-d81bb19240f5?auto=format&fit=crop&w=1200&q=80",
-        alt: "Príprava pozemku po búraní",
+        src: "/realizacie/teren-01.jpg",
+        alt: "Pozemok po zemných prácach",
       },
     ],
   },
@@ -141,9 +138,8 @@ export const works: Work[] = [
     year: "Prípojky",
     description:
       "Vodovodné, kanalizačné, plynové a elektrické prípojky. Výkop, uloženie a zásyp v jednom zadaní.",
-    image:
-      "https://images.unsplash.com/photo-1678512691253-9ec1c66efa1f?auto=format&fit=crop&w=1400&q=80",
-    imageAlt: "Realizácia prípojok a výkop rýh",
+    image: "/realizacie/pripojky-01.jpg",
+    imageAlt: "Výkop ryhy pri dome pre prípojky",
     featured: false,
     span: "small",
     challenge:
@@ -160,16 +156,16 @@ export const works: Work[] = [
     ],
     gallery: [
       {
-        src: "https://images.unsplash.com/photo-1678512691253-9ec1c66efa1f?auto=format&fit=crop&w=1400&q=80",
-        alt: "Príprava prípojok na pozemku",
+        src: "/realizacie/vykop-04.jpg",
+        alt: "Výkop pri základoch domu",
       },
       {
-        src: "https://images.unsplash.com/photo-1652303518335-949c16edc6d9?auto=format&fit=crop&w=1200&q=80",
-        alt: "Výkop rýh pre inžinierske siete",
+        src: "/realizacie/vykop-02.jpg",
+        alt: "Výkop ryhy na pozemku",
       },
       {
-        src: "https://images.unsplash.com/photo-1652303518335-949c16edc6d9?auto=format&fit=crop&w=1200&q=80",
-        alt: "Stavenisko s pripravenými sieťami",
+        src: "/realizacie/vykop-03.jpg",
+        alt: "Bager pri výkope na pozemku",
       },
     ],
   },
@@ -180,9 +176,8 @@ export const works: Work[] = [
     year: "Doprava",
     description:
       "Dovezieme kameň, štrk, hlinu a ďalšie sypké materiály. Zabezpečíme aj odvoz prebytočnej zeminy.",
-    image:
-      "https://images.unsplash.com/photo-1580901369227-308f6f40bdeb?auto=format&fit=crop&w=1600&q=80",
-    imageAlt: "Dovoz štrku a sypkých materiálov",
+    image: "/realizacie/material-01.jpg",
+    imageAlt: "Dovezený štrk pripravený na pozemku",
     featured: true,
     span: "large",
     challenge:
@@ -199,16 +194,16 @@ export const works: Work[] = [
     ],
     gallery: [
       {
-        src: "https://images.unsplash.com/photo-1580901369227-308f6f40bdeb?auto=format&fit=crop&w=1400&q=80",
-        alt: "Sypký materiál na stavbe",
+        src: "/realizacie/podlozie-02.jpg",
+        alt: "Štrk rozprestretý na pripravenej ploche",
       },
       {
-        src: "https://images.unsplash.com/photo-1504307651254-35680f356dfd?auto=format&fit=crop&w=1200&q=80",
-        alt: "Manipulácia s materiálom na stavenisku",
+        src: "/realizacie/stroj-01.jpg",
+        alt: "Presun techniky na stavbu",
       },
       {
-        src: "https://images.unsplash.com/photo-1541888946425-d81bb19240f5?auto=format&fit=crop&w=1200&q=80",
-        alt: "Stavenisko so zemnými prácami",
+        src: "/realizacie/podlozie-01.jpg",
+        alt: "Práca s materiálom na pozemku",
       },
     ],
   },
@@ -219,8 +214,7 @@ export const works: Work[] = [
     year: "Dlažba",
     description:
       "Pripravíme podložie pod zámkovú dlažbu, zasypeme základy a dokončíme nadväzujúce zemné práce.",
-    image:
-      "https://images.unsplash.com/photo-1652303518335-949c16edc6d9?auto=format&fit=crop&w=1600&q=80",
+    image: "/realizacie/podlozie-01.jpg",
     imageAlt: "Príprava podložia pod spevnenú plochu",
     featured: true,
     span: "large",
@@ -238,16 +232,16 @@ export const works: Work[] = [
     ],
     gallery: [
       {
-        src: "https://images.unsplash.com/photo-1652303518335-949c16edc6d9?auto=format&fit=crop&w=1400&q=80",
-        alt: "Príprava podložia pod dlažbu",
+        src: "/realizacie/podlozie-02.jpg",
+        alt: "Upravovanie štrkového podložia",
       },
       {
-        src: "https://images.unsplash.com/photo-1614536932221-a5cfa068755d?auto=format&fit=crop&w=1200&q=80",
-        alt: "Úprava terénu okolo spevnenej plochy",
+        src: "/realizacie/material-01.jpg",
+        alt: "Štrk pripravený na podložie",
       },
       {
-        src: "https://images.unsplash.com/photo-1652303518335-949c16edc6d9?auto=format&fit=crop&w=1200&q=80",
-        alt: "Dokončená príprava staveniska",
+        src: "/realizacie/teren-01.jpg",
+        alt: "Upravená plocha pri dome",
       },
     ],
   },

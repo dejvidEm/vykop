@@ -25,9 +25,8 @@ export const services: Service[] = [
       "Odstránenie pňov",
       "A iné",
     ],
-    image:
-      "https://images.unsplash.com/photo-1652303518335-949c16edc6d9?auto=format&fit=crop&w=1600&q=80",
-    imageAlt: "Bager pri zemných a výkopových prácach na stavenisku",
+    image: "/realizacie/vykop-01.jpg",
+    imageAlt: "Bager pri zemných a výkopových prácach na pozemku",
     span: "large",
     aspect: "aspect-[16/9]",
   },
@@ -38,9 +37,8 @@ export const services: Service[] = [
     description:
       "Odstránime rôzne typy objektov a pripravíme miesto na ďalšiu výstavbu. Pracujeme s ohľadom na okolie a následný odvoz materiálu.",
     items: ["Odstránenie rôznych typov objektov"],
-    image:
-      "https://images.unsplash.com/photo-1647163756796-b362425f19a3?auto=format&fit=crop&w=1200&q=80",
-    imageAlt: "Stavenisko počas búracích a prípravných prác",
+    image: "/realizacie/teren-02.jpg",
+    imageAlt: "Bager pri práci na pozemku",
     span: "small",
     aspect: "aspect-[3/4]",
   },
@@ -51,9 +49,8 @@ export const services: Service[] = [
     description:
       "Dovezieme kameň, štrk, hlinu a ďalšie sypké materiály. Zabezpečíme aj odvoz prebytočnej zeminy a stavebného odpadu.",
     items: ["Kameň", "Štrk", "Hlina a iné"],
-    image:
-      "https://images.unsplash.com/photo-1580901369227-308f6f40bdeb?auto=format&fit=crop&w=1200&q=80",
-    imageAlt: "Sypký stavebný materiál pripravený na dovoz",
+    image: "/realizacie/material-01.jpg",
+    imageAlt: "Dovezený štrk pripravený na pozemku",
     span: "small",
     aspect: "aspect-square",
   },
@@ -69,9 +66,8 @@ export const services: Service[] = [
       "Plynové prípojky",
       "Elektrické prípojky",
     ],
-    image:
-      "https://images.unsplash.com/photo-1678512691253-9ec1c66efa1f?auto=format&fit=crop&w=1200&q=80",
-    imageAlt: "Príprava inžinierskych sietí a prípojok",
+    image: "/realizacie/pripojky-01.jpg",
+    imageAlt: "Výkop ryhy pri dome pre prípojky",
     span: "small",
     aspect: "aspect-[4/3]",
   },
@@ -86,8 +82,7 @@ export const services: Service[] = [
       "Zásyp základov",
       "A ďalšie práce podľa dohody",
     ],
-    image:
-      "https://images.unsplash.com/photo-1614536932221-a5cfa068755d?auto=format&fit=crop&w=1200&q=80",
+    image: "/realizacie/podlozie-02.jpg",
     imageAlt: "Príprava podložia a spevnených plôch",
     span: "small",
     aspect: "aspect-[4/5]",

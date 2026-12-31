@@ -7,7 +7,7 @@ export default function ProcessSection() {
       <div className="grid grid-cols-1 md:grid-cols-2 gap-lg items-center">
         <FadeInUp className="overflow-hidden aspect-[4/3] bg-surface-container">
           <img
-            src="https://images.unsplash.com/photo-1652303518335-949c16edc6d9?auto=format&fit=crop&w=1400&q=80"
+            src="/realizacie/vykop-02.jpg"
             alt="Bager pri výkopových prácach"
             className="w-full h-full object-cover grayscale"
           />

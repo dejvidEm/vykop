@@ -23,20 +23,15 @@ export default function FAQSection() {
                 onClick={() => setOpenIndex(openIndex === i ? null : i)}
                 className="w-full flex justify-between items-center py-md gap-md text-left"
               >
-                <div className="flex items-center gap-md">
-                  <span className="font-label-sm text-label-sm uppercase tracking-widest text-on-secondary-container hidden sm:block flex-shrink-0 w-28">
-                    {faq.category}
-                  </span>
-                  <h4 className="font-h2 text-[clamp(16px,2.2vw,28px)] leading-[130%] tracking-[-0.01em] font-semibold text-primary">
-                    {faq.question}
-                  </h4>
-                </div>
+                <h4 className="font-h2 text-[clamp(16px,2.2vw,28px)] leading-[130%] tracking-[-0.01em] font-semibold text-primary">
+                  {faq.question}
+                </h4>
                 <span className="material-symbols-outlined text-primary flex-shrink-0 transition-transform duration-300" style={{ transform: openIndex === i ? "rotate(45deg)" : "rotate(0deg)" }}>
                   add
                 </span>
               </button>
               {openIndex === i && (
-                <p className="font-body-md text-body-md text-on-surface-variant pb-md sm:pl-[8.5rem] max-w-2xl">
+                <p className="font-body-md text-body-md text-on-surface-variant pb-md max-w-2xl">
                   {faq.answer}
                 </p>
               )}

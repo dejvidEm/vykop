@@ -13,14 +13,14 @@ function HeroVisual({ compact = false }: { compact?: boolean }) {
     >
       <span
         aria-hidden="true"
-        className="absolute w-[78%] aspect-square rounded-full bg-accent"
+        className="absolute w-[78%] aspect-square rounded-full bg-[#F5C400]"
       />
       <span
         aria-hidden="true"
-        className="absolute w-[90%] aspect-square rounded-full border border-accent/45"
+        className="absolute w-[90%] aspect-square rounded-full border border-[#F5C400]/55"
       />
       <img
-        src="/hero-excavator.png"
+        src="/hero-excavator-turquoise.png?v=logo"
         alt="Bager pripravený na výkopové a zemné práce"
         className="relative z-10 w-full h-auto object-contain"
       />

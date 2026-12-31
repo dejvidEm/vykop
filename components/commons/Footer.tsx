@@ -11,16 +11,19 @@ export default function Footer() {
   return (
     <footer className="bg-on-background w-full">
       <div className="flex flex-col md:flex-row justify-between items-start w-full px-6 md:px-container-margin py-lg gap-lg">
-        <div className="flex flex-col gap-md max-w-xs">
-          <Logo inverted markClassName="w-12 h-12" />
-          <p className="font-label-sm text-label-sm uppercase tracking-widest text-surface-variant leading-loose">
-            {siteConfig.tagline}
-            <br />
+        <div className="flex flex-col max-w-xs">
+          <div className="flex flex-col gap-[8px]">
+            <Logo inverted markClassName="w-12 h-12" />
+            <p className="font-label-sm text-label-sm uppercase tracking-widest text-surface-variant">
+              {siteConfig.tagline}
+            </p>
+          </div>
+          <p className="mt-md font-body-lg text-body-lg font-semibold tracking-[0.02em] text-surface">
             {siteConfig.slogan}
           </p>
           <a
             href={siteConfig.phoneHref}
-            className="font-h2 text-h2 text-accent hover:text-surface transition-colors"
+            className="mt-base font-h2 text-h2 text-accent hover:text-surface transition-colors"
           >
             <PhoneMark />
           </a>

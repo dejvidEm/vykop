@@ -7,7 +7,7 @@ export default function ServiceArea() {
     <section aria-label="Kde pôsobíme">
       <div className="px-6 md:px-container-margin pt-lg pb-md md:pt-xl md:pb-lg">
         <div className="grid grid-cols-1 md:grid-cols-12 gap-md md:gap-gutter items-end">
-          <FadeInUp className="md:col-span-8">
+          <FadeInUp className="md:col-span-7">
             <h2 className="font-h1 text-[clamp(28px,4vw,48px)] leading-[120%] tracking-[-0.02em] font-bold uppercase text-primary">
               Kde pôsobíme
             </h2>
@@ -32,9 +32,10 @@ export default function ServiceArea() {
               ))}
             </ul>
           </FadeInUp>
-          <FadeInUp delay={120} className="md:col-span-4">
-            <p className="font-body-lg text-body-lg text-primary max-w-md md:text-right md:ml-auto">
-              Po dohode vieme zabezpečiť práce po celom Slovensku.
+          <FadeInUp delay={120} className="md:col-span-5">
+            <p className="font-body-lg text-body-lg text-primary md:text-right md:ml-auto">
+              Po dohode vieme zabezpečiť práce po{" "}
+              <span className="whitespace-nowrap">celom Slovensku</span>.
             </p>
           </FadeInUp>
         </div>

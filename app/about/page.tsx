@@ -105,18 +105,13 @@ export default function AboutPage() {
             <div className="flex flex-col gap-md">
               {aboutProcess.map((step, i) => (
                 <FadeInUp key={step.number} delay={i * 80}>
-                  <div className={`flex items-start gap-md ${i < aboutProcess.length - 1 ? "border-b border-outline-variant pb-md" : ""}`}>
-                    <span className="font-h2 text-h2 text-accent opacity-80 flex-shrink-0 leading-none">
-                      {step.number}
-                    </span>
-                    <div>
-                      <h5 className="font-label-sm text-label-sm uppercase tracking-widest font-bold mb-xs">
-                        {step.title}
-                      </h5>
-                      <p className="font-body-md text-body-md text-on-surface-variant">
-                        {step.description}
-                      </p>
-                    </div>
+                  <div className={i < aboutProcess.length - 1 ? "border-b border-outline-variant pb-md" : ""}>
+                    <h5 className="font-label-sm text-label-sm uppercase tracking-widest font-bold mb-xs">
+                      {step.title}
+                    </h5>
+                    <p className="font-body-md text-body-md text-on-surface-variant">
+                      {step.description}
+                    </p>
                   </div>
                 </FadeInUp>
               ))}
