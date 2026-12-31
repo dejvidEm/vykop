@@ -13,11 +13,7 @@ function HeroVisual({ compact = false }: { compact?: boolean }) {
     >
       <span
         aria-hidden="true"
-        className="absolute w-[78%] aspect-square rounded-full bg-[#F5C400]"
-      />
-      <span
-        aria-hidden="true"
-        className="absolute w-[90%] aspect-square rounded-full border border-[#F5C400]/55"
+        className="absolute w-[78%] aspect-square rounded-full bg-[#E5E5E5]"
       />
       <img
         src="/hero-excavator-turquoise.png?v=logo"
