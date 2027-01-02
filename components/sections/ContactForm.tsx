@@ -23,6 +23,9 @@ export default function ContactForm() {
   })
   const [errors, setErrors] = useState<FormErrors>({})
   const [submitted, setSubmitted] = useState(false)
+  const [submitting, setSubmitting] = useState(false)
+  const [submitError, setSubmitError] = useState("")
+  const [company, setCompany] = useState("")
 
   function handleChange(
     e: React.ChangeEvent<HTMLInputElement | HTMLSelectElement | HTMLTextAreaElement>
@@ -37,14 +40,35 @@ export default function ContactForm() {
     }
   }
 
-  function handleSubmit(e: React.FormEvent) {
+  async function handleSubmit(e: React.FormEvent) {
     e.preventDefault()
     const validation = validateContactForm(form)
     if (hasErrors(validation)) {
       setErrors(validation)
       return
     }
-    setSubmitted(true)
+
+    setSubmitting(true)
+    setSubmitError("")
+
+    try {
+      const response = await fetch("/api/order", {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({ ...form, company }),
+      })
+
+      if (!response.ok) {
+        setSubmitError("Odoslanie sa nepodarilo. Skúste to znova alebo zavolajte na 0917 349 360.")
+        return
+      }
+
+      setSubmitted(true)
+    } catch {
+      setSubmitError("Odoslanie sa nepodarilo. Skúste to znova alebo zavolajte na 0917 349 360.")
+    } finally {
+      setSubmitting(false)
+    }
   }
 
   if (submitted) {
@@ -62,7 +86,19 @@ export default function ContactForm() {
   }
 
   return (
-    <form onSubmit={handleSubmit} className="flex flex-col gap-md" noValidate>
+    <form onSubmit={handleSubmit} className="relative flex flex-col gap-md" noValidate>
+      <div className="absolute -left-[9999px] h-0 w-0 overflow-hidden" aria-hidden="true">
+        <label htmlFor="company">Firma</label>
+        <input
+          id="company"
+          name="company"
+          type="text"
+          tabIndex={-1}
+          autoComplete="off"
+          value={company}
+          onChange={(e) => setCompany(e.target.value)}
+        />
+      </div>
       <div className="grid grid-cols-1 md:grid-cols-2 gap-gutter">
         <div className="flex flex-col gap-xs">
           <label htmlFor="name" className="font-label-sm text-label-sm uppercase text-on-secondary-container">
@@ -176,12 +212,17 @@ export default function ContactForm() {
         )}
       </div>
 
+      {submitError && (
+        <p className="font-body-md text-body-md text-error">{submitError}</p>
+      )}
+
       <div className="pt-md">
         <button
           type="submit"
-          className="w-full md:w-auto bg-primary text-on-primary px-md py-sm font-label-sm text-label-sm uppercase tracking-widest hover:bg-accent hover:text-on-accent transition-colors duration-200"
+          disabled={submitting}
+          className="w-full md:w-auto bg-primary text-on-primary px-md py-sm font-label-sm text-label-sm uppercase tracking-widest hover:bg-accent hover:text-on-accent transition-colors duration-200 disabled:opacity-60 disabled:cursor-not-allowed"
         >
-          Odoslať objednávku
+          {submitting ? "Odosielam..." : "Odoslať objednávku"}
         </button>
       </div>
     </form>
